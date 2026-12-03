@@ -1,4 +1,4 @@
-Written against v0.3.0.
+Written against v0.4.0.
 
 One entry per symptom, as you meet it: the message or behavior, its cause, and the fix.
 
@@ -37,6 +37,8 @@ The page builder field's Sets panel in the blueprint builder lists nothing.
 A page or an article fails with "Fieldset not found" for a handle such as `uamsweb_set_reusable_content_basic_page`, or a block that rendered before renders nothing.
 
 **Cause:** v0.2.0 no longer ships the fieldsets and views of the logo list, news, knowledge base topics and reusable content landing page blocks, or of the `reusable_content` Bard set. Each is registered by the add-on that owns it (`aether-logo-list`, `aether-posts`, `aether-knowledge-base`, `aether-reusable-content`). A site import that still names the page builder's copy no longer resolves.
+
+v0.4.0 also stops shipping the three Find-a-Doc blocks (`uamsweb_block_fad_expertise`, `uamsweb_block_fad_clinical_resources` and `uamsweb_block_fad_locations`), which `aether-clinical` v0.4.0 or later registers. A host that does not install it loses those blocks from the picker.
 
 **Fix:** install the owning add-on, and change the import to its namespace, for example `aether-reusable-content::uamsweb_set_reusable_content_basic_page`.
 
